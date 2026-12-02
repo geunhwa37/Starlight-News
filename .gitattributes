@@ -14,3 +14,6 @@ ArticleLocal-KG/model/params/training_deltas/**/*.safetensors filter=lfs diff=lf
 
 # 외부 수집 raw CSV는 줄바꿈을 포함한 원본 byte를 보존
 ArticleLocal-KG/data/raw/ssafy/*.csv -text
+
+# Preserve presentation PDFs without text line-ending conversion.
+*.pdf binary
